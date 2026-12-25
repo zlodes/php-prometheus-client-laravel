@@ -23,7 +23,7 @@ final class ScheduledCollect extends Command
     ): void {
         $collectorClasses = $schedulableCollectorRegistry->getAll();
 
-        $logger->info("Running scheduled metrics collectors", [
+        $logger->debug("Running scheduled metrics collectors", [
             'collectors_count' => count($collectorClasses),
         ]);
 
